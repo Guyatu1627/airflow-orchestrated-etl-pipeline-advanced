@@ -1,4 +1,4 @@
-# Airflow Orchestrated ETL Pipeline (Advanced)
+# Airflow Orchestrated ETL Pipeline 
 
 This project implements an advanced ETL pipeline orchestrated by Apache Airflow.
 
