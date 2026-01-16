@@ -1,0 +1,8 @@
+.env
+logs/
+plugins/
+config/
+*.pyc
+__pycache__/
+.DS_Store
+init_logs.txt
